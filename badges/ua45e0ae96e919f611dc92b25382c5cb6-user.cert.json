@@ -3,13 +3,13 @@
   "username": "ua45e0ae96e919f611dc92b25382c5cb6",
   "quiz_type": "user",
   "repo_identifier": "wattiii/talents_and_skills",
-  "skill_hash": "9b58bbc6afccbbb472e13e616c05b5623e05a6c0ab8caa763c92e3bf98273f88",
-  "score": 1.0,
-  "passed_questions": 10,
+  "skill_hash": "327b494b518b4f7d461177ecc0b513f4aa041ab046117b3dfb040c1bf43609c5",
+  "score": 0.9,
+  "passed_questions": 9,
   "total_questions": 10,
   "required_score": 0.8,
   "badge_url": "https://raw.githubusercontent.com/wattiii/ctlb-demo-badges/main/badges/ua45e0ae96e919f611dc92b25382c5cb6-user.svg",
-  "certified_at": "2026-12-29T13:53:19.822251+00:00",
+  "certified_at": "2026-12-29T15:14:12.653762+00:00",
   "folder": "skills/it-is-a-cat/skill.md",
   "consent_sandboxing": true,
   "consent_ed25519": true,
@@ -21,8 +21,8 @@
   "verification": {
     "method": "sha256",
     "skill_hash_algorithm": "SHA-256",
-    "ed25519_verified": false,
-    "ed25519_public_key": null,
+    "ed25519_verified": true,
+    "ed25519_public_key": "cP56eiaSR1lo+53QVWu2M73gWoGc2Pd1bmod7jXaL4Y=",
     "badge_repo": "wattiii/ctlb-demo-badges"
   }
 }
