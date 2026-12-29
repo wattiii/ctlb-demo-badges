@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="32" role="img" aria-label="Constrained Talent Certified: user" data-skill-hash="5ea32667c2b0f54c6c2eb91c6befeebed6cb8fc59c391117154558c333e4a208" data-score="1.00" data-certified-at="2026-12-28T15:52:34.370233+00:00" data-repo="wattiii/talents_and_skills" data-username="ua45e0ae96e919f611dc92b25382c5cb6" data-quiz-type="user" data-folder="README.md" data-consent-sandboxing="true" data-consent-ed25519="true">
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="44" role="img" aria-label="Constrained Talent Certified: user" data-skill-hash="9b58bbc6afccbbb472e13e616c05b5623e05a6c0ab8caa763c92e3bf98273f88" data-score="1.00" data-certified-at="2026-12-29T12:07:20.472023+00:00" data-repo="wattiii/talents_and_skills" data-username="ua45e0ae96e919f611dc92b25382c5cb6" data-quiz-type="user" data-folder="README.md" data-consent-sandboxing="true" data-consent-ed25519="true">
   <metadata>
-    <skill-hash>5ea32667c2b0f54c6c2eb91c6befeebed6cb8fc59c391117154558c333e4a208</skill-hash>
+    <skill-hash>9b58bbc6afccbbb472e13e616c05b5623e05a6c0ab8caa763c92e3bf98273f88</skill-hash>
     <score>1.0</score>
-    <certified-at>2026-12-28T15:52:34.370267+00:00</certified-at>
+    <certified-at>2026-12-29T12:07:20.472059+00:00</certified-at>
     <repo>wattiii/talents_and_skills</repo>
     <username>ua45e0ae96e919f611dc92b25382c5cb6</username>
     <quiz-type>user</quiz-type>
@@ -11,10 +11,10 @@
     <consent-ed25519>true</consent-ed25519>
     <schema-version>1.0</schema-version>
   </metadata>
-  <rect width="280" height="32" rx="4" fill="#006600"/>
-  <rect x="4" y="4" width="24" height="24" rx="2" fill="#00ff00"/>
-  <text x="16" y="22" text-anchor="middle" fill="#000000" font-family="system-ui, sans-serif" font-size="14" font-weight="bold">TH</text>
-  <text x="36" y="21" fill="white" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Constrained Talent Certified</text>
-  <text x="240" y="21" fill="#88ff88" font-family="system-ui, sans-serif" font-size="11" font-weight="500">user</text>
-  <text x="276" y="21" text-anchor="end" fill="#66cc66" font-family="system-ui, sans-serif" font-size="9">ua45e0ae96e919f611dc92b25382c5cb6</text>
+  <rect width="280" height="44" rx="4" fill="#006600"/>
+  <rect x="4" y="4" width="36" height="36" rx="2" fill="#00ff00"/>
+  <text x="22" y="28" text-anchor="middle" fill="#000000" font-family="system-ui, sans-serif" font-size="14" font-weight="bold">CT</text>
+  <text x="48" y="19" fill="white" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Constrained Talent Certified</text>
+  <text x="48" y="35" fill="#88ff88" font-family="system-ui, sans-serif" font-size="11" font-weight="500">user</text>
+  <text x="276" y="35" text-anchor="end" fill="#66cc66" font-family="system-ui, sans-serif" font-size="9">ua45e0ae…</text>
 </svg>
