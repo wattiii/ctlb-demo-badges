@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "username": "ua45e0ae96e919f611dc92b25382c5cb6",
+  "quiz_type": "advanced",
+  "repo_identifier": "wattiii/talents_and_skills",
+  "skill_hash": "80246b323ecc04f1c2e5728358a55fb25570ad758edf62468fd4388b42fb0e25",
+  "score": 0.9,
+  "passed_questions": 9,
+  "total_questions": 10,
+  "required_score": 0.8,
+  "badge_url": "https://raw.githubusercontent.com/wattiii/ctlb-demo-badges/main/badges/ua45e0ae96e919f611dc92b25382c5cb6-advanced.svg",
+  "certified_at": "2026-12-30T13:40:22.157328+00:00",
+  "folder": "skills/ed25519-hash-chain/SKILL.md",
+  "consent_sandboxing": true,
+  "consent_ed25519": true,
+  "assessment": {
+    "type": "open-book reading-recall quiz",
+    "statement": "This account passed an open-book reading-recall quiz on the skill whose content hash is recorded here, at the time shown.",
+    "limits": "The quiz is open-book and exact-match. It is not proof that a human understood, wrote or can apply the skill, and not proof of who used the account."
+  },
+  "verification": {
+    "method": "sha256",
+    "skill_hash_algorithm": "SHA-256",
+    "ed25519_verified": true,
+    "ed25519_public_key": "cP56eiaSR1lo+53QVWu2M73gWoGc2Pd1bmod7jXaL4Y=",
+    "badge_repo": "wattiii/ctlb-demo-badges"
+  }
+}
