@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="44" role="img" aria-label="Constrained Talent Certified: advanced" data-skill-hash="80246b323ecc04f1c2e5728358a55fb25570ad758edf62468fd4388b42fb0e25" data-score="0.90" data-certified-at="2026-12-30T13:40:19.489564+00:00" data-repo="wattiii/talents_and_skills" data-username="ua45e0ae96e919f611dc92b25382c5cb6" data-quiz-type="advanced" data-folder="skills/ed25519-hash-chain/SKILL.md" data-consent-sandboxing="true" data-consent-ed25519="true">
+  <metadata>
+    <skill-hash>80246b323ecc04f1c2e5728358a55fb25570ad758edf62468fd4388b42fb0e25</skill-hash>
+    <score>0.9</score>
+    <certified-at>2026-12-30T13:40:19.489612+00:00</certified-at>
+    <repo>wattiii/talents_and_skills</repo>
+    <username>ua45e0ae96e919f611dc92b25382c5cb6</username>
+    <quiz-type>advanced</quiz-type>
+    <folder>skills/ed25519-hash-chain/SKILL.md</folder>
+    <consent-sandboxing>true</consent-sandboxing>
+    <consent-ed25519>true</consent-ed25519>
+    <schema-version>1.0</schema-version>
+  </metadata>
+  <rect width="280" height="44" rx="4" fill="#006600"/>
+  <rect x="4" y="4" width="36" height="36" rx="2" fill="#00ff00"/>
+  <text x="22" y="28" text-anchor="middle" fill="#000000" font-family="system-ui, sans-serif" font-size="14" font-weight="bold">CT</text>
+  <text x="48" y="19" fill="white" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Constrained Talent Certified</text>
+  <text x="48" y="35" fill="#88ff88" font-family="system-ui, sans-serif" font-size="11" font-weight="500">advanced</text>
+  <text x="276" y="35" text-anchor="end" fill="#66cc66" font-family="system-ui, sans-serif" font-size="9">ua45e0ae…</text>
+</svg>
