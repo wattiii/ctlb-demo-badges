@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="44" role="img" aria-label="Constrained Talent Certified: user" data-skill-hash="9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509" data-score="1.00" data-certified-at="2026-12-31T21:08:58.966024+00:00" data-repo="DietrichGebert/ponytail" data-username="ua45e0ae96e919f611dc92b25382c5cb6" data-quiz-type="user" data-folder="skills/ponytail/SKILL.md" data-consent-sandboxing="true" data-consent-ed25519="true">
+  <metadata>
+    <skill-hash>9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509</skill-hash>
+    <score>1.0</score>
+    <certified-at>2026-12-31T21:08:58.966058+00:00</certified-at>
+    <repo>DietrichGebert/ponytail</repo>
+    <username>ua45e0ae96e919f611dc92b25382c5cb6</username>
+    <quiz-type>user</quiz-type>
+    <folder>skills/ponytail/SKILL.md</folder>
+    <consent-sandboxing>true</consent-sandboxing>
+    <consent-ed25519>true</consent-ed25519>
+    <schema-version>1.0</schema-version>
+  </metadata>
+  <rect width="280" height="44" rx="4" fill="#006600"/>
+  <rect x="4" y="4" width="36" height="36" rx="2" fill="#00ff00"/>
+  <text x="22" y="28" text-anchor="middle" fill="#000000" font-family="system-ui, sans-serif" font-size="14" font-weight="bold">CT</text>
+  <text x="48" y="19" fill="white" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Constrained Talent Certified</text>
+  <text x="48" y="35" fill="#88ff88" font-family="system-ui, sans-serif" font-size="11" font-weight="500">user</text>
+  <text x="276" y="35" text-anchor="end" fill="#66cc66" font-family="system-ui, sans-serif" font-size="9">ua45e0ae…</text>
+</svg>
