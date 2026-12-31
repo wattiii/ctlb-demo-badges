@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "username": "ua45e0ae96e919f611dc92b25382c5cb6",
+  "quiz_type": "user",
+  "repo_identifier": "DietrichGebert/ponytail",
+  "skill_hash": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+  "score": 1.0,
+  "passed_questions": 10,
+  "total_questions": 10,
+  "required_score": 0.8,
+  "badge_url": "https://raw.githubusercontent.com/wattiii/ctlb-demo-badges/main/badges/ua45e0ae96e919f611dc92b25382c5cb6-user-152c8f72.svg",
+  "certified_at": "2026-12-31T21:09:01.513632+00:00",
+  "folder": "skills/ponytail/SKILL.md",
+  "consent_sandboxing": true,
+  "consent_ed25519": true,
+  "assessment": {
+    "type": "open-book reading-recall quiz",
+    "statement": "This account passed an open-book reading-recall quiz on the skill whose content hash is recorded here, at the time shown.",
+    "limits": "The quiz is open-book and exact-match. It is not proof that a human understood, wrote or can apply the skill, and not proof of who used the account."
+  },
+  "verification": {
+    "method": "sha256",
+    "skill_hash_algorithm": "SHA-256",
+    "ed25519_verified": false,
+    "ed25519_public_key": null,
+    "badge_repo": "wattiii/ctlb-demo-badges"
+  }
+}
